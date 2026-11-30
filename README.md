@@ -1,23 +1,21 @@
 [![CI](https://github.com/SAP/alm-plug-in-for-grafana/actions/workflows/main_ci.yaml/badge.svg)](https://github.com/SAP/alm-plug-in-for-grafana/actions/workflows/main_ci.yaml)
 [![REUSE status](https://api.reuse.software/badge/github.com/SAP/alm-plug-in-for-grafana)](https://api.reuse.software/info/github.com/SAP/alm-plug-in-for-grafana)
 
-# ALM Plug-In for Grafana
+# ALM Plugin for Grafana
 
-Latest release ![Latest release](https://img.shields.io/github/v/release/SAP/alm-plug-in-for-grafana)
+[![Latest release](https://img.shields.io/github/v/release/SAP/alm-plug-in-for-grafana)](https://github.com/SAP/alm-plug-in-for-grafana/releases/latest)
 
-The ALM plug-in for Grafana (alm-plug-in-for-grafana) lets you extend your analytics solutions for application life-cycle management.
+The ALM plugin for Grafana connects **SAP Cloud ALM** or **SAP Focused RUN** to Grafana so you can build dashboards for application lifecycle management. It retrieves data through a REST interface and supports table and time series formats.
 
-This plugin is based on the SAP Cloud ALM analytics API, which is documented [here](https://api.sap.com/api/CALM_ANALYTICS/overview).
-This API enables you to build dashboards and reports aggregating all types of data managed by SAP Cloud ALM. It comes with OData and REST endpoints exposing analytics data.
+For SAP Cloud ALM, the plugin uses the [SAP Cloud ALM Analytics API](https://api.sap.com/api/CALM_ANALYTICS/overview). The API provides REST and OData endpoints for building dashboards and reports from the analytics data it exposes.
 
-With the SAP ALM plug-in for REST interface you are able to connect your **SAP Cloud ALM** or **SAP Focused RUN** tenants and get data in table format or time-series format to get new insights into your various ALM processes.
+The SAP Cloud ALM Analytics API lets you:
 
-The goals of the SAP Cloud ALM analytics API are:
-- Access SAP Cloud ALM analytics through a generic single-entry point.
-- Mix analytics data from all SAP Cloud ALM components (use-cases) by means of a standard API.
-- Access time series as well as table data on the same interface.
-- Consume SAP Cloud ALM analytics from SAP Analytics Cloud or from an OData consumer without coding.
-- Consume SAP Cloud ALM analytics from third-party frontend applications.
+- Access analytics through a single entry point.
+- Combine analytics data across SAP Cloud ALM use cases through a standard API.
+- Retrieve time series and table data through the same interface.
+- Use analytics in SAP Analytics Cloud or other OData consumers without writing code.
+- Build integrations with third-party frontend applications.
 
 
 ## Compatibility
@@ -29,39 +27,40 @@ The goals of the SAP Cloud ALM analytics API are:
 
 ## Content
 
-The ALM plug-in for Grafana provides the following components:
-- [Data source plug-in](sap-alm-dp-api-datasource) — see the [full documentation](sap-alm-dp-api-datasource/README.md) for installation, setup, and query configuration.
+This repository contains the [data source plugin](sap-alm-dp-api-datasource). See the [data source plugin documentation](sap-alm-dp-api-datasource/README.md) for installation, setup, and query configuration.
 
 
 ## Getting Started
 
-1. Install the data source plugin in your Grafana instance (see [Package Assembly](sap-alm-dp-api-datasource/README.md#package-assembly)).
-2. Configure your SAP Cloud ALM or SAP Focused RUN connection (see [Setup](sap-alm-dp-api-datasource/README.md#setup)).
-3. Start building dashboards using the [Query Configuration](sap-alm-dp-api-datasource/README.md#query-configuration) guide.
+1. [Build and install the data source plugin](sap-alm-dp-api-datasource/README.md#package-assembly) in your Grafana instance.
+2. [Configure your SAP Cloud ALM or SAP Focused RUN connection](sap-alm-dp-api-datasource/README.md#setup).
+3. [Configure queries](sap-alm-dp-api-datasource/README.md#query-configuration) to build your dashboards.
 
 
 ## Want to Learn More?
 
-If you want to learn more about SAP Cloud ALM:
-- Take a look at our page in [SAP Support Portal](https://support.sap.com/en/alm/sap-cloud-alm.html)
-- Check out the [blogs in the community](https://blogs.sap.com/tags/73554900100700002361/)
-- Watch some [videos on YouTube on SAP Cloud ALM](https://www.youtube.com/playlist?list=PLFrwZZeBUtfiJyWpJ2nmokXOFSue_Z7sQ)
+Learn more about SAP Cloud ALM:
 
-If you want to learn more about the SAP Cloud ALM API:
-- [SAP help.sap.com](https://help.sap.com/viewer/fe419bfabbdc46dfbddbfd78b21483d5/2021-06-30/en-US/25fda4490062486e88f0712302e8b801.html)
-- [SAP Cloud ALM API HUB](https://api.sap.com/package/SAPCloudALM?section=Artifacts)
+- [SAP Cloud ALM on SAP Support Portal](https://support.sap.com/en/alm/sap-cloud-alm.html)
+- [SAP Community for application lifecycle management](https://community.sap.com/topics/application-lifecycle-management)
+- [SAP Cloud ALM video playlist](https://www.youtube.com/playlist?list=PLFrwZZeBUtfiJyWpJ2nmokXOFSue_Z7sQ)
+
+Explore the SAP Cloud ALM APIs:
+
+- [API Guide for SAP Cloud ALM on SAP Help Portal](https://help.sap.com/docs/cloud-alm/apis/about)
+- [SAP Cloud ALM APIs on SAP Business Accelerator Hub](https://api.sap.com/package/SAPCloudALM)
 
 
 ## How to Obtain Support
 
-[Create an issue](https://github.com/SAP/alm-plug-in-for-grafana/issues) in this repository if you find a bug or have questions about the content.
+[Open a GitHub issue](https://github.com/SAP/alm-plug-in-for-grafana/issues) to report a bug or ask a question about the plugin or its documentation.
 
-For additional support, [ask a question in SAP Community](https://answers.sap.com/questions/ask.html).
+For questions and discussions about SAP Cloud ALM, visit the [SAP Community page for application lifecycle management](https://community.sap.com/topics/application-lifecycle-management).
 
 
 ## Contributing
 
-Check out [CONTRIBUTING.md](CONTRIBUTING.md)
+See the [contribution guidelines](CONTRIBUTING.md).
 
 
 ## License
